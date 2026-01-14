@@ -58,7 +58,7 @@ export default function About() {
                     height={1000}
                     className="group-hover:scale-105 transition-transform duration-300"
                   />
-                  <button
+                  {/* <button
                     onClick={openVideo}
                     className="absolute inset-0 flex items-center justify-center z-10 hover:scale-110 transition-transform duration-300"
                     aria-label="Play video"
@@ -70,7 +70,7 @@ export default function About() {
                       height={100}
                       className="drop-shadow-2xl"
                     />
-                  </button>
+                  </button> */}
                 </div>
               </div>
             </div>
